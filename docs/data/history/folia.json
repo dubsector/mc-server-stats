@@ -5363,6 +5363,10 @@
     [
       1795824000000,
       2447
+    ],
+    [
+      1795910400000,
+      2415
     ]
   ],
   "versions": {
@@ -15888,22 +15892,22 @@
         "stable": false
       },
       {
+        "version": "1.20.4",
+        "count": 4,
+        "stable": false
+      },
+      {
         "version": "1.21.1",
-        "count": 3,
+        "count": 4,
         "stable": true
       },
       {
-        "version": "1.20.4",
-        "count": 5,
+        "version": "1.21.5",
+        "count": 4,
         "stable": false
       },
       {
         "version": "1.20.6",
-        "count": 5,
-        "stable": false
-      },
-      {
-        "version": "1.21.5",
         "count": 5,
         "stable": false
       },
@@ -15919,32 +15923,32 @@
       },
       {
         "version": "1.21.8",
-        "count": 38,
+        "count": 36,
         "stable": true
       },
       {
         "version": "1.21.4",
-        "count": 47,
+        "count": 43,
+        "stable": false
+      },
+      {
+        "version": "26.2",
+        "count": 391,
         "stable": false
       },
       {
         "version": "26.1.2",
-        "count": 395,
+        "count": 396,
         "stable": true
       },
       {
-        "version": "26.2",
-        "count": 396,
-        "stable": false
-      },
-      {
         "version": "1.21.11",
-        "count": 474,
+        "count": 462,
         "stable": true
       },
       {
         "version": "26.3",
-        "count": 1059,
+        "count": 1050,
         "stable": true
       }
     ]
