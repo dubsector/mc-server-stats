@@ -4799,6 +4799,10 @@
     [
       1795824000000,
       4903
+    ],
+    [
+      1795910400000,
+      4911
     ]
   ],
   "versions": {
@@ -15735,17 +15739,17 @@
       },
       {
         "version": "1.21.6",
-        "count": 3,
-        "stable": true
-      },
-      {
-        "version": "1.20.1",
         "count": 4,
         "stable": true
       },
       {
+        "version": "1.20.1",
+        "count": 6,
+        "stable": true
+      },
+      {
         "version": "1.21.7",
-        "count": 12,
+        "count": 13,
         "stable": true
       },
       {
@@ -15755,12 +15759,12 @@
       },
       {
         "version": "1.21.1",
-        "count": 20,
+        "count": 21,
         "stable": true
       },
       {
         "version": "1.20.4",
-        "count": 21,
+        "count": 23,
         "stable": true
       },
       {
@@ -15770,27 +15774,27 @@
       },
       {
         "version": "1.21.8",
-        "count": 198,
+        "count": 194,
         "stable": false
       },
       {
         "version": "1.21.4",
-        "count": 381,
+        "count": 374,
         "stable": true
       },
       {
         "version": "26.2",
-        "count": 879,
+        "count": 869,
         "stable": false
       },
       {
         "version": "26.3",
-        "count": 964,
+        "count": 963,
         "stable": false
       },
       {
         "version": "1.21.11",
-        "count": 2269,
+        "count": 2292,
         "stable": true
       }
     ]
