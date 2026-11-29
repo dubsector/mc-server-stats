@@ -4778,7 +4778,27 @@
     ],
     [
       1795392000000,
+      4898
+    ],
+    [
+      1795478400000,
       4840
+    ],
+    [
+      1795564800000,
+      4871
+    ],
+    [
+      1795651200000,
+      4867
+    ],
+    [
+      1795737600000,
+      4874
+    ],
+    [
+      1795824000000,
+      4903
     ]
   ],
   "versions": {
@@ -15684,6 +15704,93 @@
       {
         "version": "1.21.11",
         "count": 2247,
+        "stable": true
+      }
+    ],
+    "2026-11-29": [
+      {
+        "version": "1.20.2",
+        "count": 1,
+        "stable": true
+      },
+      {
+        "version": "1.21",
+        "count": 1,
+        "stable": true
+      },
+      {
+        "version": "26.4 Snapshot 8",
+        "count": 1,
+        "stable": false
+      },
+      {
+        "version": "1.21.3",
+        "count": 2,
+        "stable": true
+      },
+      {
+        "version": "1.20.6",
+        "count": 3,
+        "stable": true
+      },
+      {
+        "version": "1.21.6",
+        "count": 3,
+        "stable": true
+      },
+      {
+        "version": "1.20.1",
+        "count": 4,
+        "stable": true
+      },
+      {
+        "version": "1.21.7",
+        "count": 12,
+        "stable": true
+      },
+      {
+        "version": "1.21.5",
+        "count": 14,
+        "stable": true
+      },
+      {
+        "version": "1.21.1",
+        "count": 20,
+        "stable": true
+      },
+      {
+        "version": "1.20.4",
+        "count": 21,
+        "stable": true
+      },
+      {
+        "version": "26.1.2",
+        "count": 130,
+        "stable": false
+      },
+      {
+        "version": "1.21.8",
+        "count": 198,
+        "stable": false
+      },
+      {
+        "version": "1.21.4",
+        "count": 381,
+        "stable": true
+      },
+      {
+        "version": "26.2",
+        "count": 879,
+        "stable": false
+      },
+      {
+        "version": "26.3",
+        "count": 964,
+        "stable": false
+      },
+      {
+        "version": "1.21.11",
+        "count": 2269,
         "stable": true
       }
     ]
