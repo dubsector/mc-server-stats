@@ -4810,7 +4810,11 @@
     ],
     [
       1796083200000,
-      4971
+      4838
+    ],
+    [
+      1796169600000,
+      4877
     ]
   ],
   "versions": {
@@ -15977,6 +15981,93 @@
       {
         "version": "1.21.11",
         "count": 2311,
+        "stable": true
+      }
+    ],
+    "2026-12-02": [
+      {
+        "version": "1.21",
+        "count": 1,
+        "stable": true
+      },
+      {
+        "version": "26.4 Snapshot 8",
+        "count": 1,
+        "stable": false
+      },
+      {
+        "version": "1.20.2",
+        "count": 2,
+        "stable": true
+      },
+      {
+        "version": "1.21.3",
+        "count": 2,
+        "stable": true
+      },
+      {
+        "version": "1.20.1",
+        "count": 4,
+        "stable": true
+      },
+      {
+        "version": "1.20.6",
+        "count": 4,
+        "stable": true
+      },
+      {
+        "version": "1.21.6",
+        "count": 4,
+        "stable": true
+      },
+      {
+        "version": "1.21.7",
+        "count": 12,
+        "stable": true
+      },
+      {
+        "version": "1.21.5",
+        "count": 14,
+        "stable": true
+      },
+      {
+        "version": "1.21.1",
+        "count": 21,
+        "stable": true
+      },
+      {
+        "version": "1.20.4",
+        "count": 22,
+        "stable": true
+      },
+      {
+        "version": "26.1.2",
+        "count": 121,
+        "stable": false
+      },
+      {
+        "version": "1.21.8",
+        "count": 184,
+        "stable": false
+      },
+      {
+        "version": "1.21.4",
+        "count": 363,
+        "stable": true
+      },
+      {
+        "version": "26.2",
+        "count": 842,
+        "stable": false
+      },
+      {
+        "version": "26.3",
+        "count": 1005,
+        "stable": false
+      },
+      {
+        "version": "1.21.11",
+        "count": 2275,
         "stable": true
       }
     ]
