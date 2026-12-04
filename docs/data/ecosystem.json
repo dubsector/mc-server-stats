@@ -7504,5 +7504,59 @@
       "name": "Other",
       "count": 1685
     }
+  ],
+  "2026-12-04": [
+    {
+      "name": "Paper",
+      "count": 131089
+    },
+    {
+      "name": "Purpur",
+      "count": 15406
+    },
+    {
+      "name": "Spigot",
+      "count": 9406
+    },
+    {
+      "name": "Unknown",
+      "count": 5448
+    },
+    {
+      "name": "Leaf",
+      "count": 4465
+    },
+    {
+      "name": "UniverseSpigot",
+      "count": 2130
+    },
+    {
+      "name": "Folia",
+      "count": 1554
+    },
+    {
+      "name": "Arclight",
+      "count": 1342
+    },
+    {
+      "name": "AdvancedSlimePaper",
+      "count": 869
+    },
+    {
+      "name": "Canvas",
+      "count": 788
+    },
+    {
+      "name": "Mohist",
+      "count": 767
+    },
+    {
+      "name": "CatServer",
+      "count": 582
+    },
+    {
+      "name": "Other",
+      "count": 1657
+    }
   ]
 }
